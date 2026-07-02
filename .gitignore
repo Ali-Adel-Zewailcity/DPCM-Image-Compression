@@ -1,0 +1,43 @@
+# Compiled Java class files
+*.class
+
+# Package files
+*.jar
+
+# Build output
+bin/
+out/
+build/
+target/
+
+# IDE files
+.idea/
+*.iml
+*.iws
+*.ipr
+*.eclipse
+.classpath
+.project
+.settings/
+
+# VSCode (keep launch.json, ignore workspace settings)
+.vscode/*.log
+.vscode/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Test images and output
+original_gray.png
+reconstructed.png
+*.tmp
+
+# JavaFX SDK (do not commit, reference locally)
+javafx-sdk*/
+*.docx
+*.pdf
+Images/
+Reconstructed/*
+Explainations/*
